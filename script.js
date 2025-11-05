@@ -1,6 +1,6 @@
 // Array para armazenar as 5 notas
 
-let i = 0;
+
 
 // Loop para solicitar as 5 notas do usuário
 while (i < 5) {
